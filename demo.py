@@ -1,9 +1,4 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Mar 21 09:46:39 2023
 
-@author: V003280
-"""
 
 import numpy as np
 
