@@ -328,7 +328,7 @@ if __name__ == '__main__':
     
     #read file
 
-    path = 'C:/Users/v003280/Desktop/pvad-try/dev-clean-small'
+    path = './dev-clean'
      
 
     obj = os.scandir(path)
